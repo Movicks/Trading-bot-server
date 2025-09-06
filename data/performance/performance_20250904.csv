@@ -1,0 +1,4 @@
+timestamp,portfolio_value,daily_pnl,daily_return,active_positions,active_orders,risk_alerts,connection_status,error_count
+2025-09-04 16:16:25.594796,100000,0,0.0,0,0,0,disconnected,0
+2025-09-04 17:24:58.670352,100000,0,0.0,0,0,0,disconnected,0
+2025-09-04 17:34:58.589491,100000,0,0.0,0,0,0,disconnected,0
